@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+torch>=2.0
+shap>=0.44
+matplotlib
+streamlit>=1.30
